@@ -1,0 +1,1 @@
+Here are the game rules of Weapon Legend.
